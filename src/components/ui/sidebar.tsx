@@ -537,6 +537,7 @@ const SidebarMenuButton = React.forwardRef<
   HTMLButtonElement,
   React.ComponentProps<"button"> & {
     asChild?: boolean
+    isSubmenu?: boolean
     isActive?: boolean
     tooltip?: string | React.ComponentProps<typeof TooltipContent>
   } & VariantProps<typeof sidebarMenuButtonVariants>
@@ -544,6 +545,7 @@ const SidebarMenuButton = React.forwardRef<
   (
     {
       asChild = false,
+      isSubmenu,
       isActive = false,
       variant = "default",
       size = "default",
